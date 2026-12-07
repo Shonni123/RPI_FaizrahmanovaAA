@@ -1,0 +1,14 @@
+:root {
+  --bg-page: #f3edfc;
+  --bg-surface: #ffffff;
+  --bg-badge: #f1ebfb;
+  --accent-primary: #6d3aa8;
+  --accent-primary-hover: #7c48ba;
+  --accent-peach: #efc2a2;
+  --text-primary: #2c233a;
+  --text-secondary: #7e768d;
+  --border-subtle: rgba(109, 58, 168, 0.14);
+  --shadow-soft: 0 10px 30px rgba(44, 35, 58, 0.08);
+  --shadow-card: 0 8px 24px rgba(44, 35, 58, 0.07);
+  --shadow-btn: 0 4px 14px rgba(109, 58, 168, 0.25);
+}
