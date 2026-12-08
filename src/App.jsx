@@ -24,6 +24,7 @@ export default function App() {
           <SectionStub
             sectionId={activeSection}
             onBackHome={() => setActiveSection('about')}
+            onOpenContact={() => setIsContactOpen(true)}
           />
         )}
       </main>
